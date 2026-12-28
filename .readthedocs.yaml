@@ -5,4 +5,4 @@ build:
     python: "3.12"
   commands:
     - mkdir -p $READTHEDOCS_OUTPUT/html
-    - cp index.html $READTHEDOCS_OUTPUT/html/index.html
+    - cp rtd-vk-shorts-guide.html $READTHEDOCS_OUTPUT/html/index.html
